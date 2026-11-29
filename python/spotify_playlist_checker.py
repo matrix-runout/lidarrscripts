@@ -43,7 +43,7 @@ except ImportError:
 
 # MusicBrainz API configuration
 MB_API_URL = "https://musicbrainz.org/ws/2"
-MB_USER_AGENT = "SpotifyPlaylistChecker/1.0 (https://github.com/jasonpatrickellykrause/lidarrscripts)"
+MB_USER_AGENT = "SpotifyPlaylistChecker/1.0 (https://github.com/matrix-runout/lidarrscripts)"
 MB_RATE_LIMIT = 1.0  # Seconds between requests (MusicBrainz requires 1 request per second)
 
 # Streaming service URL patterns

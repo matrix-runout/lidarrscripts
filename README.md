@@ -5,7 +5,7 @@ A collection of scripts for managing a [Lidarr](https://lidarr.audio/) library: 
 ## Setup
 
 ```bash
-git clone https://github.com/jasonpatrickellykrause/lidarrscripts.git
+git clone https://github.com/matrix-runout/lidarrscripts.git
 cd lidarrscripts
 pip install -r requirements.txt
 export LIDARR_API_KEY="your-api-key"   # Settings > General > Show Advanced > API Key

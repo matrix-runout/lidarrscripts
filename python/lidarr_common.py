@@ -14,7 +14,7 @@ from typing import Any, Dict, List, Optional
 import requests
 
 # MusicBrainz requires a real contact URL in the user agent, not a placeholder.
-MB_USER_AGENT_CONTACT = "https://github.com/jasonpatrickellykrause/lidarrscripts"
+MB_USER_AGENT_CONTACT = "https://github.com/matrix-runout/lidarrscripts"
 
 # MusicBrainz's "Various Artists" placeholder - never a real artist to add.
 VARIOUS_ARTISTS_MBID = "89ad4ac3-39f7-470e-963a-56509c546377"
